@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "from-wordpress-to-mern-and-postgresql",
+    "title": "From WordPress Templates to MERN Stack — and Why I Started Learning PostgreSQL",
+    "excerpt": "A short, honest look at how I moved from building WordPress sites during my internship to writing full-stack MERN apps remotely, and what pushed me to finally sit down and learn PostgreSQL.",
+    "category": "Development Journey",
+    "date": "December 18, 2026",
+    "readTime": "5 min read",
+    "author": "Eyasin Arafat",
+    "authorRole": "Full Stack Developer",
+    "tags": ["MERN Stack", "PostgreSQL", "Next.js", "Career"],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "When I started my WordPress internship in late 2024, my biggest concern was making sure a client's homepage looked right on a small Android phone and didn't break when someone updated a plugin. It was practical work, and it taught me things tutorials rarely mention — like listening to what a client actually wants, meeting deadlines, and debugging messy CSS at midnight."
+      },
+      {
+        "type": "paragraph",
+        "text": "At the same time, I kept running into a wall. Whenever a feature didn't fit neatly inside a plugin, I felt stuck. I wanted to own the logic behind the button, not just style it. That itch is what pulled me deeper into JavaScript, React, and eventually the full MERN stack."
+      },
+      {
+        "type": "heading",
+        "text": "Stepping into MERN on real projects"
+      },
+      {
+        "type": "paragraph",
+        "text": "Moving to a remote MERN Stack Developer role at Bengal-IT in 2025 changed how I think about code. Suddenly, my React components weren't isolated practice apps — they were talking to real Express APIs, handling JWT authentication, validating user input, and dealing with edge cases I never noticed before."
+      },
+      {
+        "type": "paragraph",
+        "text": "MongoDB felt comfortable right away. Storing JSON-like documents that looked just like the objects I was already passing around in JavaScript made shipping features fast. For dashboards, portfolios, and content-heavy apps, it still gets out of my way and lets me build."
+      },
+      {
+        "type": "heading",
+        "text": "What made me pick up PostgreSQL"
+      },
+      {
+        "type": "paragraph",
+        "text": "After a few months of working on larger backend features, I noticed a pattern. I was spending extra time in application code just trying to keep related data in sync — checking if an order belonged to a valid user, preventing duplicate records, and writing multi-step updates by hand."
+      },
+      {
+        "type": "paragraph",
+        "text": "That's when PostgreSQL stopped sounding intimidating and started sounding useful. Foreign keys, constraints, and transactions aren't just textbook words — they're guardrails that stop bad data before it ever reaches production."
+      },
+      {
+        "type": "code",
+        "language": "sql",
+        "text": "CREATE TABLE orders (\n  id SERIAL PRIMARY KEY,\n  user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,\n  total_amount NUMERIC(10, 2) NOT NULL CHECK (total_amount >= 0),\n  status VARCHAR(20) NOT NULL DEFAULT 'pending',\n  created_at TIMESTAMPTZ DEFAULT NOW()\n);"
+      },
+      {
+        "type": "paragraph",
+        "text": "Writing a schema like that for the first time felt slower than dropping a field into a Mongoose model. Five minutes later, when I intentionally tried to insert a negative total and the database rejected it immediately, it clicked. The database itself was doing the boring safety checks for me."
+      },
+      {
+        "type": "heading",
+        "text": "Where I am now"
+      },
+      {
+        "type": "paragraph",
+        "text": "I'm not abandoning MongoDB — it's still a great tool for the right job. The difference now is that I don't treat it as the only tool. If a project has flexible, document-style data, MongoDB makes sense. If it revolves around users, payments, bookings, or strict relationships, I reach for PostgreSQL."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you're coming from WordPress or frontend-only work and wondering whether backend or SQL is worth the effort: it is. You don't need to master everything in a weekend. Pick one small project, model the tables carefully, break a few queries, and let the concepts stick through actual work."
+      }
+    ]
+  }
+]

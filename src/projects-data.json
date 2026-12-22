@@ -1,0 +1,144 @@
+[
+  {
+    "id": 1,
+    "title": "Blood Bridge",
+    "description": "BloodBridge connects voluntary donors with patients to save lives seamlessly. A life-saving web application connecting voluntary blood donors with emergency recipients via location-aware search and donor requests.",
+    "image": "https://i.ibb.co.com/cSVfV2V2/Bloodportfolio.png",
+    "gallery": [
+      "https://i.ibb.co.com/QFTrmcfB/blood1.png",
+      "https://i.ibb.co.com/WvptpjYZ/blood2.png",
+      "https://i.ibb.co.com/qLTPp0VL/blood4.png",
+      "https://i.ibb.co.com/wFFnCXBm/blood5.png",
+      "https://i.ibb.co.com/6RZ3MpmZ/blood6.png",
+      "https://i.ibb.co.com/5X3LRPX2/blood7.png"
+    ],
+    "link": "https://assignment-10-client-sooty.vercel.app",
+    "githubLink": "https://github.com/eyasinarafat3485-gif/assignment-10",
+    "techStack": [
+      "Next.js",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+      "Better Auth",
+      "Framer Motion"
+    ],
+    "challenges": [
+      "Implementing location-based geospatial querying in MongoDB for instant nearby donor matching.",
+      "Designing a strict donor eligibility algorithm based on last donation dates and medical interval rules.",
+      "Preventing spam emergency requests through phone and email verification workflows."
+    ],
+    "futurePlans": [
+      "Integrating SMS and WhatsApp API gateways for instant broadcast alerts to matching nearby donors.",
+      "Adding a real-time Interactive Map route tracking between donor and hospital location.",
+      "Developing a mobile app version using React Native for push notification alerts."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Developers Club - WordPress Resource & Subscription Hub",
+    "description": "A comprehensive subscription-based digital marketplace and hub for WordPress developers. It provides access to premium themes, plugins, readymade templates, and SEO tools under GPL licensing with flexible membership plans, instant downloads, version changelogs, and role-based access control.",
+    "image": "https://i.ibb.co.com/cVfbbjb/subs1.png",
+    "gallery": [
+      "https://i.ibb.co.com/cVfbbjb/subs1.png",
+      "https://i.ibb.co.com/NgLwcXyy/subs22.png",
+      "https://i.ibb.co.com/cKBJjtL0/subs2.png",
+      "https://i.ibb.co.com/zTznMGXF/subs4.png",
+      "https://i.ibb.co.com/DPRjJVmn/subs5.png"
+    ],
+    "link": "https://subscription-based-project.vercel.app/",
+    "githubLink": "https://github.com/eyasinarafat3485-gif/Subscription-Based-Project",
+    "techStack": [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "Better Auth",
+      "JWT",
+      "Lenis Scroll",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Lucide React"
+    ],
+    "challenges": [
+      "Architecting a secure download and session verification system using Better Auth & JWT to protect digital GPL assets.",
+      "Ensuring ultra-smooth scrolling performance across asset listings and data-heavy changelog tables using Lenis.",
+      "Implementing robust role-based access control (RBAC) and notification management within the admin panel for guest and member verification."
+    ],
+    "futurePlans": [
+      "Integrating local automated recurring payment gateways (bKash/Nagad) for seamless monthly and yearly subscription renewals.",
+      "Developing a custom WordPress companion plugin to enable one-click direct updates inside client WP dashboards.",
+      "Adding an interactive community discussion forum and ticketing system for developer troubleshooting and requests."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "BorkaShop-E-commerce",
+    "description": "A modern e-commerce platform for modest fashion, featuring a curated collection of Abayas, Burqas, Hijabs, Niqabs, and modest wear. Designed with a clean, user-friendly shopping experience, product collections, special discounts, and convenient ordering options for customers in Bangladesh.",
+    "image": "https://i.ibb.co.com/v4ZVszGp/Borkashop.png",
+    "gallery": [
+      "https://i.ibb.co.com/MkG5G5hC/Screenshot-24.png",
+      "https://i.ibb.co.com/kV8RvxNj/Screenshot-23.png",
+      "https://i.ibb.co.com/nssTsXJ2/borka-size.png"
+    ],
+    "link": "https://borkashop.vercel.app",
+    "githubLink": "https://github.com/eyasinarafat3485-gif/BorkaShop-Frontend",
+    "techStack": [
+      "Next.js",
+      "Tailwind CSS",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Better Auth",
+      "Framer Motion"
+    ],
+    "challenges": [
+      "Building complex multi-faceted filter logic (price, brand, specifications) with instant state updates.",
+      "Ensuring secure payment verification and webhooks processing to update order status reliably.",
+      "Managing large product catalogs efficiently using paginated API queries and client-side caching."
+    ],
+    "futurePlans": [
+      "Developing an automated AI product recommendation engine based on user browsing history.",
+      "Adding an automated warranty claim tracking module for buyers.",
+      "Integrating real-time push notifications for flash sales and order status updates."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "StyleHub E-Commerce Platform",
+    "description": "A modern full-stack fashion e-commerce platform built for a smooth and engaging online shopping experience. StyleHub allows users to explore fashion collections, browse products by category, view detailed product information, manage their cart, and complete a secure checkout with multiple payment options.",
+    "image": "https://i.ibb.co.com/Rq4Q461/stylehub1.png",
+    "gallery": [
+      "https://i.ibb.co.com/Rq4Q461/stylehub1.png",
+      "https://i.ibb.co.com/FR3n6wC/825256955-1818964782787731-3065010831882875931-n.png",
+      "https://i.ibb.co.com/kgM6FpwF/stylehub3.png",
+      "https://i.ibb.co.com/Y4KVKwtY/stylehub4.png"
+    ],
+    "link": "https://style-hub-brown.vercel.app/",
+    "githubLink": "https://github.com/eyasinarafat3485-gif/Style-Hub",
+    "techStack": [
+      "Next.js",
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Tailwind CSS",
+      "Lenis",
+      "Framer Motion"
+    ],
+    "challenges": [
+      "Building a responsive and visually consistent e-commerce experience across product listing, product details, cart, and checkout pages.",
+      "Managing product categories, filtering, sorting, and dynamic product data efficiently across the application.",
+      "Implementing a smooth checkout workflow with delivery information, order summary, coupon handling, and multiple payment methods.",
+      "Creating smooth page interactions and animations while maintaining a fast and responsive user experience."
+    ],
+    "futurePlans": [
+      "Integrating real online payment gateways for a complete production-ready checkout experience.",
+      "Adding advanced product filtering, search, wishlist, and personalized recommendations.",
+      "Implementing order tracking, customer order history, and a comprehensive admin dashboard.",
+      "Adding AI-powered product recommendations and personalized shopping experiences."
+    ]
+  }
+]
