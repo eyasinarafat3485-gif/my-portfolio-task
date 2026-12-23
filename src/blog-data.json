@@ -1,5 +1,58 @@
 [
   {
+    "slug": "a-small-recognition-that-made-my-learning-journey-special",
+    "title": "A Small Recognition That Made My Learning Journey Special",
+    "excerpt": "I was selected as one of the 8 winners of Programming Hero's #MyNextLevelJourney campaign. It was a simple moment, but receiving that parcel reminded me why staying consistent with my learning matters.",
+    "category": "Personal Milestone",
+    "date": "December 23, 2026",
+    "readTime": "3 min read",
+    "author": "Eyasin Arafat",
+    "authorRole": "Full Stack Developer",
+    "tags": ["Programming Hero", "Learning Journey", "Software Engineering"],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "When I participated in Programming Hero's #MyNextLevelJourney campaign, I mostly just wanted to share my learning progress honestly. I didn't expect much from it, so finding out that I was selected as one of the 8 winners was a pleasant surprise."
+      },
+      {
+        "type": "image",
+        "src": "https://i.ibb.co.com/GvM4ZKHC/winner-reward.jpg",
+        "alt": "Programming Hero #MyNextLevelJourney campaign announcement showing all 8 winners",
+        "caption": "All 8 winners selected for Programming Hero's #MyNextLevelJourney campaign."
+      },
+      {
+        "type": "paragraph",
+        "text": "Most of the time, learning software engineering happens quietly. You spend hours reading docs, fixing bugs that turn out to be small typos, and trying to understand concepts that don't always click on the first try. Nobody really sees those days. Having my effort noticed, even in a small way, felt genuinely encouraging."
+      },
+      {
+        "type": "heading",
+        "text": "Receiving the parcel"
+      },
+      {
+        "type": "paragraph",
+        "text": "A few days later, a parcel from Programming Hero arrived. Inside were a congratulations paper, a branded T-shirt, a keyring, and a diary. Nothing fancy or over the top — just a thoughtful little package that made me smile."
+      },
+      {
+        "type": "image",
+        "src": "https://i.ibb.co.com/zTSZqyc7/Reward.jpg",
+        "alt": "Reward parcel from Programming Hero containing a congratulations paper, branded T-shirt, keyring, and diary",
+        "caption": "The parcel from Programming Hero: congratulations paper, branded T-shirt, keyring, and diary."
+      },
+      {
+        "type": "paragraph",
+        "text": "What mattered most wasn't really the items themselves, though I'm definitely keeping them around. It was the reminder that small steps add up. Seeing something physical on my desk from a community I've learned a lot from made this chapter of my journey feel a bit more real."
+      },
+      {
+        "type": "heading",
+        "text": "Moving forward"
+      },
+      {
+        "type": "paragraph",
+        "text": "There's still plenty left for me to learn, and I know I'm early in my software engineering path. I'm grateful to Programming Hero for running the campaign and for the small recognition. It didn't change everything overnight, and it doesn't need to — it just gave me a good reason to keep showing up and building."
+      }
+    ]
+  },
+  {
     "slug": "from-wordpress-to-mern-and-postgresql",
     "title": "From WordPress Templates to MERN Stack — and Why I Started Learning PostgreSQL",
     "excerpt": "A short, honest look at how I moved from building WordPress sites during my internship to writing full-stack MERN apps remotely, and what pushed me to finally sit down and learn PostgreSQL.",

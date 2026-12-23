@@ -28,7 +28,7 @@ const InfoCard = () => {
 
         <div className="flex items-center justify-center mx-auto gap-1.5 sm:gap-2 text-[11px] sm:text-xs font-medium pt-2 whitespace-nowrap">
           <span className="w-[7px] h-[7px] sm:w-[8px] sm:h-[8px] shrink-0 rounded-full bg-blue-500 shadow-[0_0_15px_#22c55e] animate-pulse" />
-          <p className='text-gray-500 dark:text-white/75 text-[11px] sm:text-xs font-medium whitespace-nowrap'>Available 9:00 AM – 10:00 PM (GMT+6 / UTC+6)</p>
+          <p className='text-gray-500 dark:text-white/75 text-[11px] sm:text-xs font-medium whitespace-nowrap'>Available 9:00 AM – 10:00 PM (UTC+6)</p>
         </div>
       </div>
 

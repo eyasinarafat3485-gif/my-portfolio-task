@@ -32,7 +32,7 @@ const BlogPage = () => {
         {blogPosts.map((post) => (
           <article
             key={post.slug}
-            className="group flex flex-col justify-between bg-white dark:bg-black rounded-2xl shadow-sm border border-gray-100 dark:border-white/10 hover:border-red-500 dark:hover:border-red-500 p-6 transition-all duration-300 hover:shadow-md md:col-span-2 lg:col-span-2"
+            className="group flex flex-col justify-between bg-white dark:bg-black rounded-2xl shadow-sm border border-gray-100 dark:border-white/10 hover:border-red-500 dark:hover:border-red-500 p-6 transition-all duration-300 hover:shadow-md"
           >
             <div>
               {/* Category & Meta */}

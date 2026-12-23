@@ -2,7 +2,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { BiX, BiHomeAlt, BiUser, BiCodeBlock, BiBriefcase, BiPhone, BiAward, BiBookOpen, BiBrain } from 'react-icons/bi';
+import { BiX, BiHomeAlt, BiUser, BiCodeBlock, BiBriefcase, BiPhone, BiAward, BiBookOpen } from 'react-icons/bi';
 import ThemeToggle from '../ThemeToggle';
 import { RiMenu3Fill } from 'react-icons/ri';
 

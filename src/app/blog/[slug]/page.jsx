@@ -98,6 +98,26 @@ const BlogDetailPage = async ({ params }) => {
                 );
               }
 
+              if (block.type === "image") {
+                return (
+                  <figure key={index} className="my-6">
+                    <div className="overflow-hidden rounded-xl border border-gray-100 dark:border-white/10 bg-gray-50 dark:bg-white/5">
+                      <img
+                        src={block.src}
+                        alt={block.alt}
+                        className="w-full h-auto object-cover"
+                        loading="lazy"
+                      />
+                    </div>
+                    {block.caption && (
+                      <figcaption className="mt-2 text-center text-xs sm:text-sm text-gray-500 dark:text-gray-400">
+                        {block.caption}
+                      </figcaption>
+                    )}
+                  </figure>
+                );
+              }
+
               return (
                 <p
                   key={index}
