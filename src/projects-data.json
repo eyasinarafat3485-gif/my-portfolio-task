@@ -1,6 +1,7 @@
 [
   {
     "id": 1,
+    "slug": "blood-bridge",
     "title": "Blood Bridge",
     "description": "BloodBridge connects voluntary donors with patients to save lives seamlessly. A life-saving web application connecting voluntary blood donors with emergency recipients via location-aware search and donor requests.",
     "image": "https://i.ibb.co.com/cSVfV2V2/Bloodportfolio.png",
@@ -37,6 +38,7 @@
   },
   {
     "id": 2,
+    "slug": "developers-club",
     "title": "Developers Club - WordPress Resource & Subscription Hub",
     "description": "A comprehensive subscription-based digital marketplace and hub for WordPress developers. It provides access to premium themes, plugins, readymade templates, and SEO tools under GPL licensing with flexible membership plans, instant downloads, version changelogs, and role-based access control.",
     "image": "https://i.ibb.co.com/cVfbbjb/subs1.png",
@@ -74,6 +76,7 @@
   },
   {
     "id": 3,
+    "slug": "borkashop",
     "title": "BorkaShop-E-commerce",
     "description": "A modern e-commerce platform for modest fashion, featuring a curated collection of Abayas, Burqas, Hijabs, Niqabs, and modest wear. Designed with a clean, user-friendly shopping experience, product collections, special discounts, and convenient ordering options for customers in Bangladesh.",
     "image": "https://i.ibb.co.com/v4ZVszGp/Borkashop.png",
@@ -107,6 +110,7 @@
   },
   {
     "id": 4,
+    "slug": "stylehub",
     "title": "StyleHub E-Commerce Platform",
     "description": "A modern full-stack fashion e-commerce platform built for a smooth and engaging online shopping experience. StyleHub allows users to explore fashion collections, browse products by category, view detailed product information, manage their cart, and complete a secure checkout with multiple payment options.",
     "image": "https://i.ibb.co.com/Rq4Q461/stylehub1.png",

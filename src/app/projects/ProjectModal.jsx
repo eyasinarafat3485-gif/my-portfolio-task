@@ -2,6 +2,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import Link from "next/link";
 import { 
   FiX, 
   FiExternalLink, 
@@ -10,7 +11,8 @@ import {
   FiCode, 
   FiAlertCircle, 
   FiTrendingUp, 
-  FiImage 
+  FiImage,
+  FiArrowRight
 } from "react-icons/fi";
 import { motion } from "framer-motion";
 
@@ -200,12 +202,21 @@ const ProjectModal = ({ project, isOpen, onClose }) => {
         </div>
 
         {/* Action Buttons */}
-        <div className="flex flex-wrap gap-4 pt-4 border-t border-slate-300 dark:border-slate-700">
+        <div className="flex flex-wrap gap-3 pt-4 border-t border-slate-300 dark:border-slate-700">
+          {project.slug && (
+            <Link
+              href={`/projects/${project.slug}`}
+              onClick={onClose}
+              className="w-full sm:w-auto flex-1 flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 dark:bg-white dark:hover:bg-slate-200 text-white dark:text-slate-900 font-semibold py-2.5 px-4 rounded-xl text-sm transition-all duration-150 shadow-md whitespace-nowrap"
+            >
+              View Full Details <FiArrowRight />
+            </Link>
+          )}
           <a
             href={liveUrl}
             target="_blank"
             rel="noreferrer"
-            className="flex-1 flex items-center justify-center gap-2 bg-red-500 hover:bg-red-600 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-all duration-150 shadow-md"
+            className="flex-1 flex items-center justify-center gap-2 bg-red-500 hover:bg-red-600 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-all duration-150 shadow-md whitespace-nowrap"
           >
             <FiExternalLink /> Live Project
           </a>
@@ -213,7 +224,7 @@ const ProjectModal = ({ project, isOpen, onClose }) => {
             href={githubUrl}
             target="_blank"
             rel="noreferrer"
-            className="flex-1 flex items-center justify-center gap-2 bg-orange-600 hover:bg-orange-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-all duration-150 border border-orange-600 shadow-md"
+            className="flex-1 flex items-center justify-center gap-2 bg-orange-600 hover:bg-orange-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-all duration-150 border border-orange-600 shadow-md whitespace-nowrap"
           >
             <FiGithub /> Client Repository
           </a>
