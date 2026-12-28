@@ -78,7 +78,7 @@ const Experience = () => {
           </div>
 
           <p className="text-gray-500 dark:text-gray-400 text-sm sm:text-base leading-relaxed line-clamp-3 sm:line-clamp-none">
-            Bengal-it excels in full-stack web development, building robust, scalable, and highly functional web applications. As a Hybrid MERN Stack Developer in Bangladesh, I am eager to leverage modern technologies like MongoDB, Express.js, React.js, and Node.js to develop responsive, pixel-perfect user interfaces and seamless backend architectures.
+            Bengal-it excels in full-stack web development, building robust, scalable, and highly functional web applications. As a Remote MERN Stack Developer in Bangladesh, I am eager to leverage modern technologies like MongoDB, Express.js, React.js, and Node.js to develop responsive, pixel-perfect user interfaces and seamless backend architectures.
           </p>
         </motion.div>
 

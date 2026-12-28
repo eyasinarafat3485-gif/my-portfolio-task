@@ -48,10 +48,14 @@
 
 
 import { useState } from "react";
-import { FiArrowUpRight, FiInfo } from "react-icons/fi";
+import Link from "next/link";
+import { FiArrowUpRight, FiGithub, FiInfo } from "react-icons/fi";
 
-function ProjectCard({ project, onOpenDetails }) {
+function ProjectCard({ project }) {
   const [hovered, setHovered] = useState(false);
+
+  const liveUrl = project.link || project.liveLink;
+  const githubUrl = project.githubLink || project.githubClient;
 
   return (
     <div
@@ -90,24 +94,38 @@ function ProjectCard({ project, onOpenDetails }) {
               </p>
 
               {/* Action Buttons */}
-              <div className="flex items-center gap-2 flex-wrap">
-                {/* Details Button (Trigger Modal) */}
-                <button
-                  onClick={() => onOpenDetails(project)}
-                  className="flex items-center gap-1 bg-orange-500 text-white px-3 py-1.5 rounded-full text-xs font-semibold hover:bg-orange-600 cursor-pointer active:scale-95 transition-all duration-150"
+              <div className="flex items-center gap-1.5 flex-wrap">
+                {/* Primary: View Details */}
+                <Link
+                  href={`/projects/${project.slug}`}
+                  className="flex items-center gap-1 bg-orange-500 text-white px-2.5 py-1.5 rounded-full text-[11px] sm:text-xs font-semibold hover:bg-orange-600 active:scale-95 transition-all duration-150 whitespace-nowrap"
                 >
                   <FiInfo /> View Details
-                </button>
+                </Link>
 
-                {/* Live Link */}
-                <a
-                  href={project.link || project.liveLink}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="flex items-center gap-1 bg-red-500 text-white px-3 py-1.5 rounded-full text-xs font-semibold hover:bg-red-600 active:scale-95 transition-all duration-150"
-                >
-                  Live Project <FiArrowUpRight />
-                </a>
+                {/* Secondary: Live Demo */}
+                {liveUrl && (
+                  <a
+                    href={liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-1 bg-red-500 text-white px-2.5 py-1.5 rounded-full text-[11px] sm:text-xs font-semibold hover:bg-red-600 active:scale-95 transition-all duration-150 whitespace-nowrap"
+                  >
+                    Live Demo <FiArrowUpRight />
+                  </a>
+                )}
+
+                {/* Secondary: GitHub */}
+                {githubUrl && (
+                  <a
+                    href={githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-1 bg-white/15 hover:bg-white/25 text-white border border-white/25 px-2.5 py-1.5 rounded-full text-[11px] sm:text-xs font-semibold active:scale-95 transition-all duration-150 whitespace-nowrap"
+                  >
+                    <FiGithub /> GitHub
+                  </a>
+                )}
               </div>
             </div>
           </div>

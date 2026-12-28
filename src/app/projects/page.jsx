@@ -1,16 +1,12 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import { FiArrowUpRight } from "react-icons/fi";
 import projects from "@/projects-data.json";
 import Link from "next/link";
 import ProjectCard from "../components/ProjectCard";
-import ProjectModal from "./ProjectModal";
 
 const RecentProjects = () => {
-  // 👈 ২. Selected project-এর স্টেট তৈরি করা হলো
-  const [selectedProject, setSelectedProject] = useState(null);
-
   const loopProjects = [...projects, ...projects];
 
   return (
@@ -37,20 +33,11 @@ const RecentProjects = () => {
               <ProjectCard
                 key={`${project.id}-${index}`}
                 project={project}
-                /* 👈 ৩. Prop পাস করা হলো যা আগের এররটি ফিক্স করবে */
-                onOpenDetails={(proj) => setSelectedProject(proj)}
               />
             ))}
           </div>
         </div>
       </div>
-
-      {/* 👈 ৪. Modal রেন্ডার করা হলো */}
-      <ProjectModal
-        project={selectedProject}
-        isOpen={!!selectedProject}
-        onClose={() => setSelectedProject(null)}
-      />
 
       <style jsx>{`
         .carousel-track {

@@ -61,17 +61,17 @@ const ProjectDetailsClient = ({ project }) => {
               <a
                 href={liveUrl}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-red-500 hover:bg-red-600 text-white font-semibold py-2.5 px-5 rounded-xl text-sm transition-all duration-150 shadow-md"
               >
-                <FiExternalLink /> Live Project
+                <FiExternalLink /> Live Demo
               </a>
             )}
             {githubUrl && (
               <a
                 href={githubUrl}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-orange-600 hover:bg-orange-700 text-white font-semibold py-2.5 px-5 rounded-xl text-sm transition-all duration-150 border border-orange-600 shadow-md"
               >
                 <FiGithub /> Client Repository
@@ -91,7 +91,7 @@ const ProjectDetailsClient = ({ project }) => {
             <a
               href={liveUrl}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="block relative group overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800"
             >
               <motion.img
@@ -140,7 +140,7 @@ const ProjectDetailsClient = ({ project }) => {
 
         {/* Details Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* Overview */}
+          {/* Overview & Description */}
           <motion.div
             initial="hidden"
             whileInView="visible"
@@ -149,12 +149,38 @@ const ProjectDetailsClient = ({ project }) => {
             className="bg-white dark:bg-black rounded-2xl p-5 sm:p-6 border border-gray-100 dark:border-white/10 shadow-sm"
           >
             <h2 className="text-lg font-bold text-slate-800 dark:text-orange-500 border-b border-gray-100 dark:border-white/10 pb-2 mb-3 flex items-center gap-2">
-              <FiInfo className="text-red-500" /> Overview
+              <FiInfo className="text-red-500" /> Description
             </h2>
             <p className="text-sm sm:text-base leading-relaxed text-gray-600 dark:text-gray-300">
               {project.description}
             </p>
           </motion.div>
+
+          {/* Key Features (rendered only when present in project data) */}
+          {Array.isArray(project.features) && project.features.length > 0 && (
+            <motion.div
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.2 }}
+              variants={fadeInUp}
+              className="bg-white dark:bg-black rounded-2xl p-5 sm:p-6 border border-gray-100 dark:border-white/10 shadow-sm md:col-span-2"
+            >
+              <h2 className="text-lg font-bold text-slate-800 dark:text-orange-500 border-b border-gray-100 dark:border-white/10 pb-2 mb-3 flex items-center gap-2">
+                <FiInfo className="text-red-500" /> Key Features
+              </h2>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                {project.features.map((item, index) => (
+                  <li
+                    key={index}
+                    className="flex items-start gap-2.5 text-sm sm:text-base text-gray-600 dark:text-gray-300 leading-relaxed"
+                  >
+                    <span className="mt-2 w-1.5 h-1.5 rounded-full bg-red-500 shrink-0" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </motion.div>
+          )}
 
           {/* Tech Stack */}
           <motion.div
